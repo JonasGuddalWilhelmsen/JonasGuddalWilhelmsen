@@ -13,4 +13,8 @@ After losing my vision in 2025, I rebuilt my whole working environment around Li
 
 - [calisthenics-training-system](https://github.com/JonasGuddalWilhelmsen/calisthenics-training-system) — a self-coached mesocycle system built from agent prompts, blueprints and a cycle-progression skill.
 
+## Content
+
+I post training content built with this system: instagram.com/zip_static
+
 Contact: jonas.jobb.wilhelmsen@hotmail.com
