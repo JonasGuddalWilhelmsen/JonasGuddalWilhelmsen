@@ -15,6 +15,6 @@ After losing my vision in 2025, I rebuilt my whole working environment around Li
 
 ## Content
 
-I post training content built with this system: instagram.com/zip_static
+I post training content built with this system: instagram.com/zip_static and youtube.com/@zip_static
 
 Contact: jonas.jobb.wilhelmsen@hotmail.com
